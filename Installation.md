@@ -6,10 +6,27 @@
 - docker version 19 or newer
 - docker-compose 1.22 or newer
 
-**Note**: The User **MUST** be in the user group `docker`. Do do that:
+**Note**: The User **MUST** be in the user group `docker`. Do do that: ([check with the Docker official guide "Post-installation steps for Linux"](https://docs.docker.com/engine/install/linux-postinstall/)
+
+1. To create the docker group and add your user:
+Create the docker group.
+```shell
+ sudo groupadd docker
+```
+2. Add your user to the docker group.
+```shell
+ sudo usermod -aG docker $USER
+```
+3. Log out and log back in so that your group membership is re-evaluated.
+
+   If testing on a virtual machine, it may be necessary to restart the virtual machine for changes to take effect.
+
+   On a desktop Linux environment such as X Windows, log out of your session completely and then log back in.
+
+   On Linux, you can also run the following command to activate the changes to groups:
 
 ```shell
-sudo gpasswd -a $USER docker
+ newgrp docker 
 ```
 
 
