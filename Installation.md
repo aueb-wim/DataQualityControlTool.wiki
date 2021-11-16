@@ -6,7 +6,7 @@
 - docker version 19 or newer
 - docker-compose 1.22 or newer
 
-**Note**: The User **MUST** be in the user group `docker`. Do do that: ([check with the Docker official guide "Post-installation steps for Linux"](https://docs.docker.com/engine/install/linux-postinstall/)
+**Note**: The User **MUST** be in the user group `docker`. Do do that check Docker official guide: ([  "Post-installation steps for Linux"](https://docs.docker.com/engine/install/linux-postinstall/))
 
 1. To create the docker group and add your user:
 Create the docker group.
