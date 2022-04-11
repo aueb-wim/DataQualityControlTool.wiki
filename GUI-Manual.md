@@ -69,6 +69,54 @@ If we choose the Data Catalogue's excel as an output, the tool offers the option
 
 If we want the DQC tool to handles those values as normal strings we select the 'Only infer empty strings as NAs` box. In that case only the '' (empty string) will be handled as a null value.
 
+## Data Catalogue's Excel validation
+             
+![DC validation](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_dc_excel_validation_tab.png)
+
+| SQL keyword | SQL keyword | SQL keyword | SQL keyword | SQL keyword |
+|-------------|-------------|-------------|-------------|-------------|
+|"ADD"|"ALL"|"ALTER"|"AND"|"ANY"|
+|"AS"|"ASC"|"BACKUP"|"BETWEEN"|"BY"|
+|"CASE"|"CHECK"|"COLUMN"|"CONSTRAINT"|"CREATE"|
+|"DATABASE"|"DEFAULT"|"DELETE"|"DESC"|"DISTINCT"|
+|"DROP"|"EXEC"|"EXISTS"|"FOREIGN"|"FROM"|
+|"FULL"|"JOIN"|"GROUP"|"HAVING"|"IN"|
+|"INDEX"|"INNER"|"INSERT"|"INT"|"INTO"|
+|"IS"|"LEFT"|"LIKE"|"LIMIT"|"NOT"|
+|"NULL"|"OR"|"ORDER"|"OUTER"|"PRIMARY"|
+|"KEY"|"PROCEDURE"|"REPLACE"|"RIGHT"|"ROWNUM"|
+|"SELECT"|"TOP"|"SET"|"TABLE"|"TRUNCATE"|
+|"UNION"|"ALL"|"UNIQUE"|"UPDATE"|"VALUES"|
+|"VIEW"|"WHERE"|"ASCII"|"CHAR_LENGTH"|"CHARACTER_LENGTH"|
+|"CONCAT"|"CONCAT_WS"|"FIELD"|"FIND_IN_SET"|"FORMAT"|
+|"INSTR"|"LCASE"|"LENGTH"|"LOCATE"|"LOWER"|
+|"LPAD"|"LTRIM"|"MID"|"POSITION"|"REPEAT"|
+|"REVERSE"|"RPAD"|"RTRIM"|"SPACE"|"SUBSTR"|
+|"SUBSTRING"|"SUBSTRING_INDEX"|"TRIM"|"UCASE"|"UPPER"|
+|"ABS"|"ACOS"|"ASIN"|"ATAN"|"ATAN2"|
+|"AVG"|"CEIL"|"CEILING"|"COS"|"COT"|
+|"COUNT"|"DEGREES"|"DIV"|"EXP"|"FLOOR"|
+|"GREATEST"|"LEAST"|"LN"|"LOG"|"LOG10"|
+|"LOG2"|"MAX"|"MIN"|"MOD"|"PI"|
+|"POW"|"POWER"|"RADIANS"|"RAND"|"ROUND"|
+|"SIGN"|"SIN"|"SQRT"|"SUM"|"TAN"|
+|"TRUNCATE"|"ADDDATE"|"ADDTIME"|"CURDATE"|"CURRENT_DATE"|
+|"CURRENT_TIME"|"CURRENT_TIMESTAMP"|"CURTIME"|"DATE"|"DATEDIFF"|
+|"DATE_ADD"|"DATE_FORMAT"|"DATE_SUB"|"DAY"|"DAYNAME"|
+|"DAYOFMONTH"|"DAYOFWEEK"|"DAYOFYEAR"|"FROM_DAYS"|"HOUR"|
+|"LAST_DAY"|"LOCALTIME"|"LOCALTIMESTAMP"|"MAKEDATE"|"MAKETIME"|
+|"MICROSECOND"|"MINUTE"|"MONTH"|"MONTHNAME"|"NOW"|
+|"PERIOD_ADD"|"PERIOD_DIFF"|"QUARTER"|"SECOND"|
+|"SEC_TO_TIME"|"STR_TO_DATE"|"SUBDATE"|"SUBTIME"|"SYSDATE"|
+|"TIME"|"TIME_FORMAT"|"TIME_TO_SEC"|"TIMEDIFF"|"TIMESTAMP"|
+|"TO_DAYS"|"WEEK"|"WEEKDAY"|"WEEKOFYEAR"|"YEAR"|
+|"YEARWEEK"|"BIN"|"BINARY"|"CASE"|"CAST"|
+|"COALESCE"|"CONNECTION_ID"|"CONV"|"CONVERT"|"CURRENT_USER"|
+|"IF"|"IFNULL"|"ISNULL"|"LAST_INSERT_ID"|"NULLIF"|
+|"SESSION_USER"|"SYSTEM_USER"|"USER"|"VERSION"|     /  |   
+
+
+
 ## Data Mapping
 
 ![Data mapping tab](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_mapping_tab_1.png)
