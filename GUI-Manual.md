@@ -73,7 +73,7 @@ If we want the DQC tool to handles those values as normal strings we select the 
              
 ![DC validation](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_dc_excel_validation_tab.png)
 
-In this tab the user  can validate a DC excel file before uploading to Data Catalogue for creating a new pathology version. Currently, the DQC tool checks the nominal variables if they have invalid enumerations and if there are duplicate concept paths. As invalid enumarations are considered all the values that start with a float number (eg "1.5T", "2,4") and values that are keywords in SQL language listed in the table below.  
+In this tab the user  can validate a DC excel file before uploading to Data Catalogue for creating a new pathology version. Currently, the DQC tool checks the nominal variables if they have invalid enumerations and if there are duplicate concept paths. **As invalid enumerations are considered all the values that start with a float number (eg "1.5T", "2,4") and values that are keywords in SQL language listed in the table below**.  
 
 | SQL keyword | SQL keyword | SQL keyword | SQL keyword | SQL keyword |
 |-------------|-------------|-------------|-------------|-------------|
