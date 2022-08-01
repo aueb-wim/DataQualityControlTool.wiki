@@ -75,7 +75,7 @@ If we want the DQC tool to handles those values as normal strings we select the 
 
 In this tab the user  can validate a DC excel file before uploading to Data Catalogue for creating a new pathology version. Currently, the DQC tool checks the nominal variables if they have invalid enumerations and if there are duplicate concept paths. **As invalid enumerations are considered all the code values (in DC excel, values *column* the enumeratios are stored as {"code", "label"} seperated by comma) that start with a float number (eg "1.5T", "2,4") and values that are keywords in SQL language listed in the table below**. For example in {"1.5T", "One and a half tonne"} is invalid, but {"one_and_half_tonne", "1.5T"} is valid. 
 
-Also, if the DC excel validation goes well, the user could save the validated data in a DataCatalogue json format via the `DC-Excel 2 DC-json Converstion Menu`. 
+Also, if the DC excel validation goes well, the user could save the validated data in a DataCatalogue json format via the `DC-excel 2 DC-json Conversion Menu`. 
 
 | SQL keyword | SQL keyword | SQL keyword | SQL keyword | SQL keyword |
 |-------------|-------------|-------------|-------------|-------------|
