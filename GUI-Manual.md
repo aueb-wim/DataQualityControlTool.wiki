@@ -29,9 +29,9 @@ The report file will be saved in the given  **output folder**, by clicking **Cre
 
 ### Data Cleaning
 
-![cleaning suggestions window](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_datacleaing_suggestion_window_1.png)
+![cleaning suggestions window](https://github.com/aueb-wim/DataQualityControlTool/blob/master/docs/img/v4.0/v4_datacleaing_suggestion_window_2.png)
 
-After reviewing the **Cleaning Suggestions** either by clicking the button **Show cleaning suggestions** or by referring the **Suggested corrections** section in the **Data Validation** report created in the previous step (Please refer to the [Report Files Descriptions and Details](https://github.com/aueb-wim/DataQualityControlTool/wiki/Report-Files---Descriptions-and-Details) wiki section for further details), we can proceed with the data cleaning operation by clicking the **Perform Cleaning** button. The cleaned dataset file will be saved in the report folder using the original dataset name with the addition of the suffix '_corrected'.
+The DQC tool makes cleaning suggestions for invalid values. Those suggestions could be edited or deleted by clicking the button **Show cleaning suggestions**. After reviewing the **Cleaning Suggestions** either by the previous mentioned method or by referring the **Suggested corrections** section in the **Data Validation** report created in the previous step (Please refer to the [Report Files Descriptions and Details](https://github.com/aueb-wim/DataQualityControlTool/wiki/Report-Files---Descriptions-and-Details) wiki section for further details), we can proceed with the data cleaning operation by clicking the **Perform Cleaning** button. The cleaned dataset file will be saved in the report folder using the original dataset name with the addition of the suffix '_corrected'.
 
 For further details about the validating and cleaning procedure of the DQC tool please refer to the [Validation & Cleaning functionality per datatype](https://github.com/aueb-wim/DataQualityControlTool/wiki/Data-Validation-&-Cleaning-functionality-(CSV)) wiki section.
 
